@@ -1,0 +1,116 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Quicksand', sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* Kvadratisk layout med fast höjd och bredd */
+.frame {
+  border: 1px solid #000;
+  width: 700px;
+  height: 650px; /* 700 till 650 kortare frame*/
+  margin: 2rem auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Rubriksektion */
+header {
+  text-align: center;
+  padding: 1rem 0 0.5rem;
+  flex-shrink: 0;
+  /*border-bottom: 1px solid #ccc;*/
+}
+
+h1 {
+  font-family: 'David Libre', serif;
+  font-size: 1.6rem;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+header p {
+  font-family: 'David Libre', serif;
+  font-size: 0.95rem;
+  margin: 0.5rem 0 0;
+}
+
+/* Innehåll med tre kolumner */
+.columns {
+  display: flex;
+  flex: 1;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+/* Varje kolumn */
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-size: 0.85rem;
+}
+
+/* Drop Cap */
+.dropcap::first-letter {
+  float: left;
+  font-size: 3.2rem;
+  line-height: 1;
+  padding-right: 0.3rem;
+  font-family: 'David Libre', serif;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Citat */
+blockquote {
+  margin: 1rem 0;
+  padding-left: 0.8rem;
+  border-left: 3px solid #ccc;
+  font-style: italic;
+  color: #555;
+}
+
+/* Bildstil */
+.image-col img {
+  width: 100%;
+  border-radius: 5%;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+/* Bildtext */
+.caption {
+  text-align: center;
+  font-weight:bold;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+/* Responsiv design Mobil*/
+@media (max-width: 700px) {
+  .columns {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .frame {
+    width: 90%;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+}
