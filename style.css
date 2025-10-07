@@ -12,13 +12,16 @@ body {
 .frame {
   border: 1px solid #000;
   width: 700px;
-  height: 650px; /* 700 till 650 kortare frame*/
+  height: 675px;
   margin: 2rem auto;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  padding-bottom: 1.5rem; /* Ger luft mellan sista raden och ramens kant */
 }
+
+
 
 /* Rubriksektion */
 header {
@@ -38,8 +41,11 @@ h1 {
 header p {
   font-family: 'David Libre', serif;
   font-size: 0.95rem;
-  margin: 0.5rem 0 0;
+  font-weight: bold;
+  text-align: left;
+  margin: 1rem 1rem 0; /* ← 0.5rem → 1rem */
 }
+
 
 /* Innehåll med tre kolumner */
 .columns {
@@ -57,7 +63,9 @@ header p {
   justify-content: flex-start;
   font-size: 0.85rem;
 }
-
+.col p {
+  color: #111;            /* ← Mörkare textfärg */
+}
 /* Drop Cap */
 .dropcap::first-letter {
   float: left;
@@ -83,8 +91,13 @@ blockquote {
   width: 100%;
   border-radius: 5%;
   display: block;
-  margin-bottom: 0.4rem;
+  margin-top: -3.8rem;   /* ↑ Bilden lyfts ännu mer */
+  margin-bottom: 0.2rem;
 }
+
+
+
+
 
 /* Bildtext */
 .caption {
